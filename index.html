@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zul Landeros — Catálogo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="logo">ZL</div>
+      <div class="brandText">
+        <h1>Zul Landeros</h1>
+        <p>Catálogo de calzado</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <input id="buscar" type="search" placeholder="Buscar modelo, marca o color…" />
+      <button id="btn_recargar" class="btn">Recargar</button>
+    </div>
+  </header>
+
+  <section class="filters">
+    <div class="filtersGrid">
+      <label>
+        Marca
+        <select id="f_marca"></select>
+      </label>
+
+      <label>
+        Talla
+        <select id="f_talla"></select>
+      </label>
+
+      <button id="btn_limpiar" class="btn btnLite">Limpiar</button>
+    </div>
+  </section>
+
+  <section class="info">
+    <span id="estado">Cargando…</span>
+  </section>
+
+  <main class="main">
+    <div id="catalogo" class="grid"></div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Zul Landeros</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
